@@ -1,0 +1,36 @@
+.Deck {
+  text-align: center;
+  padding-top: 40px;
+}
+
+.Deck-title {
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.Deck-button {
+  padding: 15px 25px;
+  background-color: #222;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  margin: 0 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.Deck-button:hover {
+  background-color: #555;
+}
+
+.Deck-button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+.Deck-cardarea {
+  margin-top: 80px;
+  height: 400px;
+  position: relative;
+}
